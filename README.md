@@ -6,10 +6,11 @@ Para este projeto, além de migrarmos do JSON para o JSON Server, vamos permitir
 
 ## Informações Gerais
 
-- Nome:
-- Matrícula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Pedro Henrique Santos de Jesus
+- Matrícula: 902884
+- Proposta de projeto escolhida: Plataforma de apresentação de países e pontos turísticos famosos.
+- Breve descrição sobre seu projeto: Mundo em Foco - plataforma de apresentação de países e pontos turísticos famosos de uma API local criada com JSON Server. A página inicial exibe informações resumidas de cada país e a página de detalhes mostra dados completos, como capital, moeda, idioma, melhor época para visitar, ponto turístico e tags, utilizando QueryString e URLSearchParams.
+
 
 **Prints do trabalho**
 
@@ -17,34 +18,70 @@ Para este projeto, além de migrarmos do JSON para o JSON Server, vamos permitir
 
 ```json
 {
-  "cidades": [
+  "paises": [
     {
       "id": 1,
-      "nome": "Paris",
-      "descricao": "Capital francesa famosa por arte, gastronomia e arquitetura icônica.",
-      "conteudo": "Paris oferece museus de classe mundial, boulevards arborizados e cafés charmosos. Ideal para quem busca história, cultura e experiências gastronômicas.",
-      "pais": "França",
+      "nome": "Japão",
+      "descricaoCurta": "Tradição, tecnologia e o Monte Fuji em uma das paisagens mais famosas da Ásia.",
+      "descricaoCompleta": "O Japão combina cidades modernas, templos históricos, culinária marcante e paisagens naturais de grande impacto. O Monte Fuji, símbolo do país, aparece como um dos cartões-postais mais reconhecidos do mundo e representa bem a união entre natureza, espiritualidade e cultura japonesa.",
+      "imagem": "assets/img/japao.jpg",
+      "categoria": "Ásia",
+      "capital": "Tóquio",
+      "moeda": "Iene japonês",
+      "idioma": "Japonês",
+      "melhorEpoca": "Março a maio e setembro a novembro",
       "destaque": true,
-      "data": "2025-03-30",
-      "imagemPrincipal": "img/paris.jpg"
+      "pontoTuristico": "Monte Fuji",
+      "tags": [
+        "Monte Fuji",
+        "Tecnologia",
+        "Templos",
+        "Cultura"
+      ]
     }
   ],
-  "atracoes": [
+  "categorias": [
     {
       "id": 1,
-      "cidadeId": 1,
-      "nome": "Torre Eiffel",
-      "descricao": "Monumento símbolo de Paris com mirantes panorâmicos.",
-      "imagem": "img/atracoes/torre_eiffel.jpg"
+      "nome": "Ásia",
+      "descricao": "Países com forte diversidade cultural, histórica e tecnológica."
+    },
+    {
+      "id": 2,
+      "nome": "Europa",
+      "descricao": "Destinos marcados por arte, arquitetura, história e gastronomia."
+    }
+  ],
+  "avaliacoes": [
+    {
+      "id": 1,
+      "paisId": 1,
+      "nota": 5,
+      "comentario": "Destino muito completo para cultura, tecnologia e paisagem natural."
+    }
+  ],
+  "favoritos": [
+    {
+      "id": 1,
+      "paisId": 1
+    }
+  ],
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Pedro Henrique",
+      "email": "pedro@example.com"
     }
   ]
 }
 ```
+## IMAGEM DA HOME
 
-<< COLOQUE A IMAGEM DA HOME AQUI >>
+![Imagem da Home com os cards dos países](public/assets/img/print-home.jpg)
 
-<< COLOQUE A IMAGEM DA TELA DE DETALHES AQUI >>
+## IMAGEM DA TELA DE DETALHES
 
+![Imagem da página de detalhes de um país](public/assets/img/print-detalhes.jpg)
 
 
 ## **Orientações Gerais**

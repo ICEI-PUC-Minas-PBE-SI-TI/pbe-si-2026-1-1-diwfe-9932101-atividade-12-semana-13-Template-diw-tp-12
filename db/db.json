@@ -1,18 +1,327 @@
 {
-  "usuarios": [
-    {
-      "id": "187cb7e5-e097-4224-8bc7-b610c855e2b1",
-      "login": "admin",
-      "senha": "123",
-      "nome": "Administrador do Sistema",
-      "email": "admin@abc.com"
-    },
-    {
-      "id": "ec37c83d-4b7f-458d-9e10-3fda7d37cd3e",
-      "login": "user",
-      "senha": "123",
-      "nome": "Usuario Comum",
-      "email": "user@abc.com"
-    }
-  ]
+"paises": [
+{
+"id": 1,
+"nome": "Japão",
+"descricaoCurta": "Tradição, tecnologia e o Monte Fuji em uma das paisagens mais famosas da Ásia.",
+"descricaoCompleta": "O Japão combina cidades modernas, templos históricos, culinária marcante e paisagens naturais de grande impacto. O Monte Fuji, símbolo do país, aparece como um dos cartões-postais mais reconhecidos do mundo e representa bem a união entre natureza, espiritualidade e cultura japonesa.",
+"imagem": "assets/img/japao.jpg",
+"categoria": "Ásia",
+"capital": "Tóquio",
+"moeda": "Iene japonês",
+"idioma": "Japonês",
+"melhorEpoca": "Março a maio e setembro a novembro",
+"destaque": true,
+"pontoTuristico": "Monte Fuji",
+"tags": [
+"Monte Fuji",
+"Tecnologia",
+"Templos",
+"Cultura"
+]
+},
+{
+"id": 2,
+"nome": "França",
+"descricaoCurta": "Arte, arquitetura e a Torre Eiffel como símbolo de uma experiência clássica europeia.",
+"descricaoCompleta": "A França é um destino muito associado à arte, gastronomia, moda e história. Paris concentra museus, cafés, monumentos e a famosa Torre Eiffel, enquanto outras regiões do país oferecem vinhedos, castelos e paisagens charmosas.",
+"imagem": "assets/img/franca.jpg",
+"categoria": "Europa",
+"capital": "Paris",
+"moeda": "Euro",
+"idioma": "Francês",
+"melhorEpoca": "Abril a junho e setembro a outubro",
+"destaque": true,
+"pontoTuristico": "Torre Eiffel",
+"tags": [
+"Torre Eiffel",
+"Arte",
+"Gastronomia",
+"História"
+]
+},
+{
+"id": 3,
+"nome": "Canadá",
+"descricaoCurta": "Lagos cristalinos, montanhas e natureza grandiosa nas paisagens de Banff.",
+"descricaoCompleta": "O Canadá é conhecido pela qualidade de vida, diversidade cultural e grandes áreas naturais preservadas. As Montanhas Rochosas e os lagos da região de Banff mostram um lado impressionante do país, perfeito para quem busca natureza e aventura.",
+"imagem": "assets/img/canada.jpg",
+"categoria": "América do Norte",
+"capital": "Ottawa",
+"moeda": "Dólar canadense",
+"idioma": "Inglês e francês",
+"melhorEpoca": "Junho a setembro",
+"destaque": false,
+"pontoTuristico": "Parque Nacional de Banff",
+"tags": [
+"Montanhas",
+"Lagos",
+"Natureza",
+"Aventura"
+]
+},
+{
+"id": 4,
+"nome": "Brasil",
+"descricaoCurta": "Paisagens tropicais, diversidade cultural e o Cristo Redentor como ícone nacional.",
+"descricaoCompleta": "O Brasil reúne praias, florestas, cidades históricas, gastronomia regional e uma das culturas mais diversas do mundo. O Cristo Redentor, no Rio de Janeiro, representa um dos pontos turísticos mais conhecidos do país e atrai visitantes de diferentes lugares.",
+"imagem": "assets/img/brasil.jpg",
+"categoria": "América do Sul",
+"capital": "Brasília",
+"moeda": "Real",
+"idioma": "Português",
+"melhorEpoca": "Abril a outubro, dependendo da região",
+"destaque": true,
+"pontoTuristico": "Cristo Redentor",
+"tags": [
+"Cristo Redentor",
+"Praias",
+"Cultura",
+"Natureza"
+]
+},
+{
+"id": 5,
+"nome": "Egito",
+"descricaoCurta": "História antiga, deserto e as Pirâmides de Gizé como patrimônio mundial.",
+"descricaoCompleta": "O Egito é um dos destinos mais marcantes para quem gosta de história, arqueologia e civilizações antigas. As Pirâmides de Gizé e a Esfinge formam um cenário único, ligado aos faraós, ao deserto e ao rio Nilo.",
+"imagem": "assets/img/egito.jpg",
+"categoria": "África",
+"capital": "Cairo",
+"moeda": "Libra egípcia",
+"idioma": "Árabe",
+"melhorEpoca": "Outubro a abril",
+"destaque": true,
+"pontoTuristico": "Pirâmides de Gizé",
+"tags": [
+"Pirâmides",
+"História",
+"Deserto",
+"Arqueologia"
+]
+},
+{
+"id": 6,
+"nome": "Itália",
+"descricaoCurta": "Ruínas históricas, culinária mundialmente famosa e o Coliseu em Roma.",
+"descricaoCompleta": "A Itália é um país essencial para quem busca arte, história, arquitetura e gastronomia. O Coliseu, em Roma, simboliza a herança do Império Romano, enquanto cidades como Veneza, Florença e Milão ampliam a diversidade de experiências.",
+"imagem": "assets/img/italia.jpg",
+"categoria": "Europa",
+"capital": "Roma",
+"moeda": "Euro",
+"idioma": "Italiano",
+"melhorEpoca": "Abril a junho e setembro a outubro",
+"destaque": false,
+"pontoTuristico": "Coliseu",
+"tags": [
+"Coliseu",
+"Arte",
+"História",
+"Gastronomia"
+]
+},
+{
+"id": 7,
+"nome": "Austrália",
+"descricaoCurta": "Cidades litorâneas, vida selvagem e a Ópera de Sydney como ícone moderno.",
+"descricaoCompleta": "A Austrália oferece praias, desertos, cidades modernas e uma fauna muito característica. A Ópera de Sydney é um dos símbolos arquitetônicos mais reconhecidos do país e representa o lado urbano e cultural australiano.",
+"imagem": "assets/img/australia.jpg",
+"categoria": "Oceania",
+"capital": "Camberra",
+"moeda": "Dólar australiano",
+"idioma": "Inglês",
+"melhorEpoca": "Setembro a novembro e março a maio",
+"destaque": false,
+"pontoTuristico": "Ópera de Sydney",
+"tags": [
+"Sydney",
+"Praias",
+"Arquitetura",
+"Natureza"
+]
+},
+{
+"id": 8,
+"nome": "México",
+"descricaoCurta": "Cultura vibrante, culinária forte e Chichén Itzá como herança maia.",
+"descricaoCompleta": "O México mistura história pré-colombiana, cidades coloridas, praias famosas e uma gastronomia muito reconhecida. Chichén Itzá é um dos principais sítios arqueológicos do país e mostra a força da civilização maia.",
+"imagem": "assets/img/mexico.jpg",
+"categoria": "América do Norte",
+"capital": "Cidade do México",
+"moeda": "Peso mexicano",
+"idioma": "Espanhol",
+"melhorEpoca": "Novembro a abril",
+"destaque": false,
+"pontoTuristico": "Chichén Itzá",
+"tags": [
+"Chichén Itzá",
+"Cultura",
+"Gastronomia",
+"História"
+]
+},
+{
+"id": 9,
+"nome": "África do Sul",
+"descricaoCurta": "Safáris, diversidade cultural e a Table Mountain dominando a paisagem da Cidade do Cabo.",
+"descricaoCompleta": "A África do Sul reúne natureza selvagem, centros urbanos importantes e grande diversidade cultural. A Table Mountain, na Cidade do Cabo, é um dos cartões-postais mais famosos do país e oferece uma vista marcante da região.",
+"imagem": "assets/img/africa-do-sul.jpg",
+"categoria": "África",
+"capital": "Pretória, Cidade do Cabo e Bloemfontein",
+"moeda": "Rand sul-africano",
+"idioma": "Inglês, africâner, zulu e outros",
+"melhorEpoca": "Maio a setembro para safáris",
+"destaque": false,
+"pontoTuristico": "Table Mountain",
+"tags": [
+"Table Mountain",
+"Safári",
+"Natureza",
+"Cultura"
+]
+},
+{
+"id": 10,
+"nome": "Nova Zelândia",
+"descricaoCurta": "Fiordes, montanhas e paisagens cinematográficas em contato direto com a natureza.",
+"descricaoCompleta": "A Nova Zelândia é conhecida por seus cenários naturais intensos, trilhas, montanhas, lagos e fiordes. Milford Sound é um dos lugares mais impressionantes do país e reforça a imagem de destino perfeito para aventura e contemplação.",
+"imagem": "assets/img/nova-zelandia.jpg",
+"categoria": "Oceania",
+"capital": "Wellington",
+"moeda": "Dólar neozelandês",
+"idioma": "Inglês e maori",
+"melhorEpoca": "Dezembro a março",
+"destaque": true,
+"pontoTuristico": "Milford Sound",
+"tags": [
+"Fiordes",
+"Montanhas",
+"Trilhas",
+"Natureza"
+]
+},
+{
+"id": 11,
+"nome": "Grécia",
+"descricaoCurta": "Ilhas azuis, história clássica e Santorini como cenário famoso do Mediterrâneo.",
+"descricaoCompleta": "A Grécia combina ruínas históricas, mitologia, praias e ilhas muito procuradas por viajantes. Santorini se destaca pelas casas brancas, igrejas de cúpulas azuis e vista para o mar Egeu.",
+"imagem": "assets/img/grecia.jpg",
+"categoria": "Europa",
+"capital": "Atenas",
+"moeda": "Euro",
+"idioma": "Grego",
+"melhorEpoca": "Abril a junho e setembro a outubro",
+"destaque": false,
+"pontoTuristico": "Santorini",
+"tags": [
+"Santorini",
+"Ilhas",
+"História",
+"Mediterrâneo"
+]
+},
+{
+"id": 12,
+"nome": "Índia",
+"descricaoCurta": "Cores, espiritualidade e o Taj Mahal como uma das construções mais admiradas do mundo.",
+"descricaoCompleta": "A Índia é um país de grande diversidade cultural, religiosa e histórica. O Taj Mahal, em Agra, é um dos monumentos mais conhecidos do planeta e representa a riqueza arquitetônica e simbólica do país.",
+"imagem": "assets/img/india.jpg",
+"categoria": "Ásia",
+"capital": "Nova Délhi",
+"moeda": "Rúpia indiana",
+"idioma": "Hindi e inglês",
+"melhorEpoca": "Outubro a março",
+"destaque": true,
+"pontoTuristico": "Taj Mahal",
+"tags": [
+"Taj Mahal",
+"Cultura",
+"Arquitetura",
+"Espiritualidade"
+]
+}
+],
+"categorias": [
+{
+"id": 1,
+"nome": "Ásia",
+"descricao": "Países com forte diversidade cultural, histórica e tecnológica."
+},
+{
+"id": 2,
+"nome": "Europa",
+"descricao": "Destinos marcados por arte, arquitetura, história e gastronomia."
+},
+{
+"id": 3,
+"nome": "América do Norte",
+"descricao": "Países com grandes cidades, parques naturais e forte influência cultural."
+},
+{
+"id": 4,
+"nome": "América do Sul",
+"descricao": "Destinos com natureza tropical, cultura vibrante e grande biodiversidade."
+},
+{
+"id": 5,
+"nome": "África",
+"descricao": "Regiões com história antiga, paisagens naturais e experiências culturais únicas."
+},
+{
+"id": 6,
+"nome": "Oceania",
+"descricao": "Destinos conhecidos por praias, fiordes, cidades modernas e natureza preservada."
+}
+],
+"avaliacoes": [
+{
+"id": 1,
+"paisId": 1,
+"nota": 5,
+"comentario": "Destino muito completo para cultura, tecnologia e paisagem natural."
+},
+{
+"id": 2,
+"paisId": 5,
+"nota": 5,
+"comentario": "Ótimo para quem gosta de história antiga e monumentos icônicos."
+},
+{
+"id": 3,
+"paisId": 10,
+"nota": 4.8,
+"comentario": "Paisagens naturais impressionantes e experiência muito visual."
+},
+{
+"id": 4,
+"paisId": 12,
+"nota": 4.7,
+"comentario": "Destino rico em cultura, espiritualidade e arquitetura."
+}
+],
+"favoritos": [
+{
+"id": 1,
+"paisId": 1
+},
+{
+"id": 2,
+"paisId": 4
+},
+{
+"id": 3,
+"paisId": 5
+},
+{
+"id": 4,
+"paisId": 12
+}
+],
+"usuarios": [
+{
+"id": 1,
+"nome": "Pedro Henrique",
+"email": "[pedro@example.com](mailto:pedro@example.com)"
+}
+]
 }
